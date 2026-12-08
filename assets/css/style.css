@@ -102,3 +102,6 @@ html.js [data-rv].in{opacity:1;transform:none}
   *{transition-duration:.001ms!important}
   html.js [data-rv]{opacity:1;transform:none}
 }
+
+/* typography override (moved out of the font stylesheet) */
+.h1.in{letter-spacing:normal!important}
